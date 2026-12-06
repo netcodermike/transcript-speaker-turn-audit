@@ -1,0 +1,29 @@
+{
+  "segments": [
+    {
+      "speaker": "Narrator A",
+      "startMs": 0,
+      "endMs": 3400
+    },
+    {
+      "speaker": "Narrator B",
+      "startMs": 2800,
+      "endMs": 4600
+    },
+    {
+      "speaker": "Narrator B",
+      "startMs": 4200,
+      "endMs": 5300
+    },
+    {
+      "speaker": "Narrator C",
+      "startMs": 6100,
+      "endMs": 7900
+    },
+    {
+      "speaker": "Narrator C",
+      "startMs": 8100,
+      "endMs": 9500
+    }
+  ]
+}
