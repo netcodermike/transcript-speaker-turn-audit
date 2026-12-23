@@ -26,3 +26,9 @@ The sample contains only invented narrator labels and time ranges.
 
 After building, run `python check.py` with Python 3.11 or newer.
 The checks cover the sample, edge cases, and invalid inputs.
+
+## Report field `peakSpeakers`
+
+Largest number of distinct speakers active at once. Overlapping segments by one speaker count once.
+
+Every JSON object must have unique field names, including nested records.
